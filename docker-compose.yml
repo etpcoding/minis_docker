@@ -1,0 +1,22 @@
+services:
+  ministrantenamt:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ministrantenamt
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATA_DIR=/app/data
+      - APP_URL=${APP_URL:-http://localhost:3000}
+      # Optional: Fester Signaturschlüssel für dauerhafte Logins über Container-Neustarts hinweg
+      # - SESSION_SECRET=bitte-langen-zufaelligen-schluessel-setzen
+    volumes:
+      - ministranten_data:/app/data
+
+volumes:
+  ministranten_data:
+    driver: local

@@ -1,0 +1,6 @@
+{
+  "name": "Ministrantenamt",
+  "description": "Selbst hostbare Pfarrei-Verwaltung und automatische Dienstplanung für Oberministranten mit konfigurierbaren Feldern, Geschwister-Kopplung, PDF- und iCal-Export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
